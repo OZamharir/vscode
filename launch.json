@@ -1,0 +1,43 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {            
+            "name": "Prepare 4D Unit Tests configuration",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "/Users/pierrefrancois/Documents/src/github/buildChain/common/Python/tu/tools/prepare_test_env.py",
+            "console": "integratedTerminal",
+            "args": [
+                "-tl","-b","main"
+            ]
+        }
+        ,
+        {            
+            "name": "Run 4D Unit Tests",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "/Users/pierrefrancois/Documents/src/github/buildChain/common/Python/tu/tu_manager.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--4d_path", "/Users/pierrefrancois/Documents/src/github/buildChain/common/Python/tu/work/4D.app",
+                "--4dserver_path", "/Users/pierrefrancois/Documents/src/github/buildChain/common/Python/tu/work/4D Server.app",
+                "--tus_path", "/Users/pierrefrancois/Documents/src/4DTests/main",
+                //"--tu","tHttpClient",
+                //"--bot"
+                //"--teamcity",
+                //"--teamcity_username","ladministrateur",
+                //"--teamcity_password","lMatYeux",
+                //"--branch","main",
+                //"--build_number","888888",
+                //"--tu","4DbotValidSign4DApp", "--buildcontinue"// or "--bot" or "--tu", depending on what you want to run
+                //"--tu","JSONFormsListbox"
+                //"--tu","4DInfiniteLoop",
+                //"--teamcity",
+               // "--teamcity_username","administrateur",
+                //"--teamcity_password","MatYeux",
+               // "--branch","main",
+                //"--build_number","888888",
+            ]
+        }
+    ]
+}
